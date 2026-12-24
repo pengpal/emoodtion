@@ -1,51 +1,49 @@
-<!-- PROJECT LOGO -->
-<br />
-<p align="center">
-  <a href="https://github.com/pengpal/emoodtion">
-    <img src="https://raw.githubusercontent.com/othneildrew/Best-README-Template/master/images/logo.png" alt="Logo" width="80" height="80">
-  </a>
-  <h3 align="center">emoodtion</h3>
-  
-  <p align="center">
-  <strong> just count your blessings :-) </strong>
-    <br />
-    <a href="https://youtu.be/CHW54I5LktI">View Video Demo »</a>
-    <br />
-    <br />
-    <a href="https://github.com/pengpal/emoodtion">Explore The Doc</a>
-    ·
-    <a href="https://github.com/pengpal/emoodtion/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/pengpal/emoodtion/issues">Request Feature</a>
-  </p>
-</p>
- 
-## Getting Started
+# emoodtion
 
-### Prerequisites
+A mood tracking app for iOS, built in 2021 with React Native and Firebase. Slide to pick how you feel, write a note and look back at your moods later.
 
-- Install [Expo CLI](https://docs.expo.dev/get-started/installation/)
-- iOS Simulator or iOS Devices
-- screen size >= 6.06 inches (recommended iphone 11 screen size)
+[Watch the demo video](https://youtu.be/CHW54I5LktI)
 
-### How to run
+## What it does
 
-```
-git clone https://github.com/pengpal/emoodtion.git
-```
-```
-yarn install
-```
-```
-expo start
+- **Mood:** The app asks how your day is going. You answer with a slider that has five moods, from terrible to happy, and add a note.
+- **Goals:** Set up to two small goals a day and check them off.
+- **Dashboard:** A calendar colours each day by its average mood. The statistics page has a heatmap for each mood and a line chart of monthly averages.
+- **Care center:** Search a list of care centers by name or province, bookmark them and leave reviews.
+- **Profile:** Sign up with email or Google, then set a username and a random avatar.
 
-//or
+## Run it
 
-yarn start
-```
+This project uses Expo SDK 43 from 2021. I checked that it installs and bundles with Node.js 16 and Expo CLI 5. The current Expo Go app only opens newer SDKs, so you need an iOS Simulator with an Expo Go version that supports SDK 43. The layout was designed for an iPhone 11 sized screen.
 
-## Design
-- [emoodtion figma](https://www.figma.com/file/d7N6gfkdZd4F4O4liD8BpM/emoodtion)
+1. Install the packages. You need [Yarn 1](https://classic.yarnpkg.com/).
 
-## Video Demo
-- [emoodtion demo](https://youtu.be/CHW54I5LktI)
+   ```sh
+   git clone https://github.com/pengpal/emoodtion.git
+   cd emoodtion
+   yarn install
+   ```
+
+2. Create a Firebase project with email sign-in and Firestore turned on. Set Firestore rules so people can only read their own moods and goals.
+
+3. Put your Firebase web config in `extra` in `app.json`. Google sign-in also needs an iOS client ID in `IOS_KEY`.
+
+4. Start the app.
+
+   ```sh
+   npx expo-cli@5.0.3 start
+   ```
+
+The care center page reads from a `care_center` collection in Firestore, which starts empty.
+
+## Known issue
+
+Avatars don't load because the DiceBear address they use has shut down.
+
+## Built with
+
+React Native, Expo, Firebase Auth, Firestore, Redux and React Native Paper.
+
+## Team
+
+[@pengpal](https://github.com/pengpal), [@cchulalak](https://github.com/cchulalak) and one other teammate.
