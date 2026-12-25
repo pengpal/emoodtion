@@ -1,20 +1,18 @@
 # emoodtion
 
-A mood tracking app for iOS, built in 2021 with React Native and Firebase. Slide to pick how you feel, write a note and look back at your moods later.
+`React Native` `Expo 43` `Firebase` `Redux` `React Native Paper`
 
-[Watch the demo video](https://youtu.be/CHW54I5LktI)
+Just count your blessings :-)
 
-## What it does
+A mood tracking app for iOS, built in 2021. Slide to pick how you feel, write a note and look back at your moods later.
 
-- **Mood:** The app asks how your day is going. You answer with a slider that has five moods, from terrible to happy, and add a note.
-- **Goals:** Set up to two small goals a day and check them off.
-- **Dashboard:** A calendar colours each day by its average mood. The statistics page has a heatmap for each mood and a line chart of monthly averages.
-- **Care center:** Search a list of care centers by name or province, bookmark them and leave reviews.
-- **Profile:** Sign up with email or Google, then set a username and a random avatar.
+[Demo video](https://youtu.be/CHW54I5LktI)
 
-## Run it
+<img src="preview.png" alt="Three screens with made-up data: today's goals and moods, a calendar coloured by mood, and the statistics page" width="100%">
 
-This project uses Expo SDK 43 from 2021. I checked that it installs and bundles with Node.js 16 and Expo CLI 5. The current Expo Go app only opens newer SDKs, so you need an iOS Simulator with an Expo Go version that supports SDK 43. The layout was designed for an iPhone 11 sized screen.
+## Quick start
+
+You need Node.js 16 and Expo CLI 5. The project uses Expo SDK 43 from 2021. The current Expo Go app only opens newer SDKs, so you need an iOS Simulator with an Expo Go version that supports SDK 43. The layout was designed for an iPhone 11 sized screen.
 
 1. Install the packages. You need [Yarn 1](https://classic.yarnpkg.com/).
 
@@ -34,19 +32,40 @@ This project uses Expo SDK 43 from 2021. I checked that it installs and bundles 
    npx expo-cli@5.0.3 start
    ```
 
-The care center page reads from a `care_center` collection in Firestore, which starts empty.
+## How it works
 
-## Known issue
+The slider saves a number from 0 to 100. The calendar averages all the moods in a day and picks one of five colours:
 
-Avatars don't load because the DiceBear address they use has shut down.
+| Average | Colour |
+| --- | --- |
+| up to 20 | grey `#949599` |
+| up to 40 | blue `#87ADC9` |
+| up to 60 | light grey `#ECEEED` |
+| up to 80 | yellow `#F9E786` |
+| above 80 | green `#7BD5BC` |
 
-## Built with
+The statistics page shows a heatmap for each mood and a line of monthly averages. Screens listen to Firestore with `onSnapshot`, so a new mood shows up right away.
 
-React Native, Expo, Firebase Auth, Firestore, Redux and React Native Paper.
+After you save a mood, the app answers with a random line from `data/moodData.js`, such as "Life happens, coffee helps" or "Be you, do you, for you".
+
+There are also small daily goals, and a list of care centers to search, bookmark and review.
+
+```
+screens/       one file per screen
+navigation/    tabs and stacks, signed in or not
+components/    shared buttons, inputs and lists
+store/         Redux state for the user and the mood being saved
+data/          questions, answers and quotes
+```
+
+## Known issues
+
+- Avatars don't load because the DiceBear address they use has shut down.
+- The care center page reads from a `care_center` collection in Firestore, which starts empty.
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx) and [@Pando5](https://github.com/Pando5).
+[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@Pando5](https://github.com/Pando5)
 
 <br>
 
