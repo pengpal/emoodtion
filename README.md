@@ -1,14 +1,22 @@
-# emoodtion
+<div align="center">
 
-`React Native` `Expo 43` `Firebase` `Redux` `React Native Paper`
+<img src="icon.svg" alt="" width="112">
+
+# emoodtion
 
 Just count your blessings :-)
 
-A mood tracking app for iOS, built in 2021. Slide to pick how you feel, write a note and look back at your moods later.
+A mood tracking app for iOS, built in 2021.
+
+`React Native` `Expo 43` `Firebase` `Redux` `React Native Paper`
 
 [Demo video](https://youtu.be/CHW54I5LktI)
 
+</div>
+
 <img src="preview.png" alt="Three screens with made-up data: today's goals and moods, a calendar coloured by mood, and the statistics page" width="100%">
+
+Slide to pick how you feel, write a note and look back at your moods later.
 
 ## Quick start
 
