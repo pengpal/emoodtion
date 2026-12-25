@@ -47,3 +47,8 @@ React Native, Expo, Firebase Auth, Firestore, Redux and React Native Paper.
 ## Team
 
 [@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx) and [@Pando5](https://github.com/Pando5).
+
+<br>
+
+<a href="https://github.com/pengpal#gh-light-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/emoodtion-light.svg" alt="Back to pengpal's profile"></a>
+<a href="https://github.com/pengpal#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/emoodtion-dark.svg" alt="Back to pengpal's profile"></a>
